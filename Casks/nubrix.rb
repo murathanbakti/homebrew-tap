@@ -1,6 +1,6 @@
 cask "nubrix" do
-  version "0.5.5"
-  sha256 "eef6640dd90f1b2ef02c8fba5d1b27d80576e4be82592c7971384b7d44f7a7bd"
+  version "0.6.0"
+  sha256 "8837a79a4709af7464d3101a2f80aa6167e8b2915e88f973fe44b20ec4a5e809"
 
   url "https://github.com/murathanbakti/nubrix/releases/download/v#{version}/Nubrix-#{version}.zip"
   name "Nubrix"
